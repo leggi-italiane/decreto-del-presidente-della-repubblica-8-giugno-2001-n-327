@@ -34,7 +34,7 @@
 - [Sezione II · Del decreto di esproprio](altro/chp_VIII.md)
 - [Art. 23. · (L-R) Contenuto ed effetti del decreto di esproprio](art-023.md)
 - [Art. 24. · (L-R) Esecuzione del decreto di esproprio](art-024.md)
-- [Art. 25. · (L) Effetti dell'espropriazione per i terzi](art-025.md)
+- [Art. 25.](art-025.md)
 - [Capo V · Il pagamento dell'indennita' di esproprio Sezione I Disposizioni generali](altro/chp_IX.md)
 - [Art. 26. · (R) Pagamento o deposito dell'indennita' provvisoria](art-026.md)
 - [Art. 27. · (R) Pagamento o deposito definitivo dell'indennita' a seguito della perizia di stima](art-027.md)
