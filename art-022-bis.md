@@ -1,6 +1,6 @@
 ## Art. 22-bis.
 
-(Occupazione d'urgenza preordinata all'occupazione)
+(Occupazione d'urgenza preordinata all'espropriazione).
 
 1. Qualora l'avvio dei lavori rivesta carattere di particolare urgenza, tale da non consentire, in relazione alla particolare natura delle opere, l'applicazione delle disposizioni di cui ai commi 1 e 2 dell'articolo 20, puo' essere emanato, senza particolari indagini e formalita', decreto motivato che determina in via provvisoria l'indennita' di espropriazione, e che dispone anche l'occupazione anticipata dei beni immobili necessari. Il decreto contiene l'elenco dei beni da espropriare e dei relativi proprietari, indica i beni da occupare e determina l'indennita' da offrire in via provvisoria. Il decreto e' notificato con le modalita' di cui al comma 4 e seguenti dell'articolo 20 con l'avvertenza che il proprietario, nei trenta giorni successivi alla immissione in possesso, puo', nel caso non condivida l'indennita' offerta, presentare osservazioni scritte e depositare documenti. (L)
 
