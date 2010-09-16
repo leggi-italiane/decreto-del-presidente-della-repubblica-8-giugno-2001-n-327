@@ -85,7 +85,7 @@
 - [Art. 52-octies. · (Decreto di imposizione di servitu').](art-052-octies.md)
 - [Art. 52-novies. · (Determinazione dell'indennita' di espropriazione).](art-052-novies.md)
 - [Titolo IV · DISPOSIZIONI SULLA TUTELA GIURISDIZIONALE](altro/chp_XXII.md)
-- [Art. 53. · (L) Disposizioni processuali](art-053.md)
+- [Art. 53.](art-053.md)
 - [Art. 54. · (L) Opposizioni alla stima](art-054.md)
 - [Titolo V · NORME FINALI E TRANSITORIE](altro/chp_XXIII.md)
 - [Art. 55. · (L) Occupazioni senza titolo, anteriori al 30 settembre 1996](art-055.md)
