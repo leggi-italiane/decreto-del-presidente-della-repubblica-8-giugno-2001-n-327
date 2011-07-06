@@ -59,6 +59,7 @@
 - [Art. 40. · (L) Disposizioni generali](art-040.md)
 - [Art. 41.](art-041.md)
 - [Art. 42. · (L) Indennita' aggiuntive](art-042.md)
+- [Art. 42-bis. · (Utilizzazione senza titolo di un bene per scopi di interesse pubblico)](art-042-bis.md)
 - [XV](altro/chp_XV.md)
 - [Art. 43. · (L) Utilizzazione senza titolo di un bene per scopi di interesse pubblico](art-043.md)
 - [Capo VIII · Indennita' dovuta al titolare del bene non espropriato](altro/chp_XVI.md)
