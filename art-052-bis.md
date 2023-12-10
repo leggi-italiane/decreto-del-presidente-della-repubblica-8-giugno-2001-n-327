@@ -1,6 +1,6 @@
 ## Art. 52-bis. · (L'espropriazione per infrastrutture lineari energetiche).
 
-1. Ai fini del presente decreto si intendono per infrastrutture lineari energetiche i gasdotti, gli elettrodotti, gli oleodotti e le reti di trasporto di fluidi termici, ivi incluse le opere, gli impianti e i servizi accessori connessi o funzionali all'esercizio degli stessi, nonche' i gasdotti e gli oleodotti necessari per la coltivazione e lo stoccaggio degli idrocarburi.
+1. Ai fini del presente decreto si intendono per infrastrutture lineari energetiche i gasdotti, gli elettrodotti, gli oleodotti e le reti di trasporto di fluidi termici, ivi incluse le opere, gli impianti e i servizi accessori connessi o funzionali all'esercizio degli stessi, le condotte necessarie per il trasporto e funzionali per lo stoccaggio di biossido di carbonio, nonche' i gasdotti e gli oleodotti necessari per la coltivazione e lo stoccaggio degli idrocarburi.
 
 2. I procedimenti amministrativi relativi alle infrastrutture di cui al comma 1 si ispirano ai principi di economicita', di efficacia, di efficienza, di pubblicita', di razionalizzazione, unificazione e semplificazione.
 
